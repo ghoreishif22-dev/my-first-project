@@ -4,10 +4,35 @@
     <title>My first project</title>
 </head>
 <body>
-    <h1>سلام فاطمههه</h1>
-    <p>بای بایییییییی</p>
-    <h2>4444444444444</h2>
-    <h1>1222222222222222222222</h1>
-    <h2>9999999999999999</h2>
+    <script>
+
+let x = Number(prompt("تعداد اعداد را وارد کنید:"));
+
+let adad = [];
+
+for (let i = 0; i < x; i++) {
+    adad[i] = Number(prompt("عدد را وارد کنید:"));
+}
+
+let max = adad[0];
+let min = adad[0];
+
+for (let i = 1; i < x; i++) {
+
+    if (adad[i] > max) {
+        max = adad[i];
+    }
+
+    if (adad[i] < min) {
+        min = adad[i];
+    }
+}
+
+document.write("بزرگ‌ترین عدد: " + max + "<br>");
+document.write("کوچک‌ترین عدد: " + min);
+
+
+
+</script>
 </body>
 </html>
