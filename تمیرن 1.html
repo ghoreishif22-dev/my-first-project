@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My first project</title>
+</head>
+<body>
+    <script>
+        let n = Number(prompt("تعداد اعداد را وارد کنید:"));
+let numbers = [];
+// دریافت اعداد
+for (let i = 0; i < n; i++) {
+    let num = Number(prompt("یک عدد وارد کنید:"));
+    numbers[i] = num;
+}
+// تابع محاسبه مجموع
+function sumArray(arr) {
+    let sum = 0;
+
+    for (let i = 0; i < arr.length; i++) {
+        sum = sum + arr[i];
+    }
+    return sum;
+}
+// تابع محاسبه میانگین
+function averageArray(arr) {
+    let sum = sumArray(arr);
+    let average = sum / arr.length;
+
+    return average;
+}
+// تابع پیدا کردن بزرگ‌ترین عدد
+function maxArray(arr) {
+    let max = arr[0];
+    for (let i = 1; i < arr.length; i++) {
+        if (arr[i] > max) {
+            max = arr[i];
+        }
+    }
+    return max;
+}
+// فراخوانی توابع
+if (n > 0) {
+    let total = sumArray(numbers);
+    let average = averageArray(numbers);
+    let maximum = maxArray(numbers);
+    document.write("مجموع: " + total + "<br>");
+document.write("میانگین: " + average + "<br>");
+document.write("بزرگ‌ترین عدد: " + maximum);
+} else {
+    console.log("تعداد اعداد باید بیشتر از صفر باشد.");
+}
+</script>
+</body>
+</html>
